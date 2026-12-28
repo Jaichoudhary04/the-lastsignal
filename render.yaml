@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: nexora
+    runtime: node
+    buildCommand: node tools/build.mjs
+    startCommand: node tools/serve.mjs
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0

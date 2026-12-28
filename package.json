@@ -1,0 +1,16 @@
+{
+  "name": "nexora-last-signal",
+  "version": "3.0.0",
+  "private": true,
+  "description": "A dual-reality 3D browser adventure",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "node tools/serve.mjs",
+    "test": "node tools/build.mjs && node --test"
+  },
+  "type": "module",
+  "engines": {"node": ">=20.11.0"},
+  "dependencies": {
+    "three": "0.188.0"
+  }
+}

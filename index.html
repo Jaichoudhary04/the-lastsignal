@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#070d19"><title>NEXORA — The Last Signal</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head><body>
+<canvas id="view" aria-label="Nexora 3D game view"></canvas>
+<div id="fx" aria-hidden="true"></div><div id="menu-shade" aria-hidden="true"></div>
+<header id="brand"><div class="mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 33V7l16 18V7h6v26L10 15v18z" fill="currentColor"/><path d="M30 7h6v26h-6z" fill="currentColor" opacity=".5"/></svg></div><span>NEXORA <b>FIELD SYSTEMS</b></span></header>
+<div id="menu-screen"></div><div id="hud" hidden></div><div id="overlay" hidden></div>
+<div id="toast" role="status"></div><div id="cinema-caption" hidden></div><div id="loading"><div class="load-mark">N</div><div>INITIALIZING NEXORA</div><div class="load-track"><i id="load-progress"></i></div><small id="load-text">Preparing city geometry</small></div>
+<script type="module" src="./src/main.js"></script></body></html>
+
